@@ -1,12 +1,12 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-02T04:39:47+00:00",
-  "generated_at_bogota": "2026-12-01T23:39:47-05:00",
+  "generated_at_utc": "2026-12-02T12:00:19+00:00",
+  "generated_at_bogota": "2026-12-02T07:00:19-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3597.44,
-  "change_24h_pct": -1.09,
+  "price": 3629.56,
+  "change_24h_pct": -0.83,
   "bias": "bajista",
-  "score": -6,
+  "score": -4,
   "trend": {
     "daily": "bajista",
     "h4": "bajista"
@@ -16,9 +16,9 @@
     "ema50": 3863.44,
     "ema200": 4224.65,
     "rsi_daily": 37.3,
-    "rsi_4h": 39.5,
+    "rsi_4h": 51.2,
     "atr_daily": 87.82,
-    "atr_4h": 31.58,
+    "atr_4h": 30.79,
     "volume_ratio": 0.72
   },
   "levels": {
@@ -35,30 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3597.44,
-    "sl": 3629.02,
-    "tp1": 3550.07,
-    "tp2": 3518.48,
+    "entry": 3629.56,
+    "sl": 3660.35,
+    "tp1": 3583.38,
+    "tp2": 3552.59,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795320000000,
-        3535.76,
-        3540.66,
-        3528.04,
-        3538.67
-      ],
-      [
-        1795334400000,
-        3538.68,
-        3560.73,
-        3538.02,
-        3556.69
-      ],
       [
         1795348800000,
         3556.69,
@@ -464,32 +450,45 @@
         3599.75,
         3568.64,
         3585.05
+      ],
+      [
+        1796184000000,
+        3585.19,
+        3614.38,
+        3584.48,
+        3609.0
+      ],
+      [
+        1796198400000,
+        3609.0,
+        3631.0,
+        3609.0,
+        3629.56
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
-    "Asia: rango 3568.64–3599.75 (31.11 USD, +0.15%). El precio está dentro de ese rango.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila Pivote en 3619.45 arriba y mín. de ayer en 3583.0 abajo."
+    "Vigila R1 en 3655.91 arriba y Pivote en 3619.45 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "pendiente",
       "opens": "7:00 p. m.",
-      "closes": "4:00 a. m.",
-      "high": 3599.75,
-      "low": 3568.64,
-      "change_pct": 0.15,
-      "range": 31.11
+      "closes": "4:00 a. m."
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3631.0,
+      "low": 3609.0,
+      "change_pct": 0.57,
+      "range": 22.0
     },
     {
       "name": "Nueva York",
@@ -499,22 +498,7 @@
     }
   ],
   "events_ok": true,
-  "events_today": [
-    {
-      "time": "10:00 a. m.",
-      "title": "ISM Manufacturing PMI",
-      "impact": "Medium",
-      "forecast": "55.0",
-      "previous": "55.5"
-    },
-    {
-      "time": "10:00 a. m.",
-      "title": "JOLTS Job Openings",
-      "impact": "Medium",
-      "forecast": "7.44M",
-      "previous": "7.52M"
-    }
-  ],
+  "events_today": [],
   "events_upcoming": [
     {
       "time": "8:30 a. m.",
@@ -543,9 +527,9 @@
   ],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3597.44 frente a EMA20 3696.67, EMA50 3863.44 y EMA200 4224.65 en diario.",
-    "RSI(14): 37 en diario y 40 en 4h. ATR diario ≈ 87.82 USD.",
+    "Sesgo bajista (puntuación -4 de ±6). Diario: tendencia bajista; 4h: bajista.",
+    "Precio 3629.56 frente a EMA20 3696.67, EMA50 3863.44 y EMA200 4224.65 en diario.",
+    "RSI(14): 37 en diario y 51 en 4h. ATR diario ≈ 87.82 USD.",
     "Volumen de ayer: 0.72× el promedio de 20 días.",
     "Pivote 3619.45; resistencias 3655.91 / 3720.09; soportes 3555.27 / 3518.81."
   ],

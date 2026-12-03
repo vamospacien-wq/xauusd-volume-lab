@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-03T12:05:38+00:00",
-  "generated_at_bogota": "2026-12-03T07:05:38-05:00",
+  "generated_at_utc": "2026-12-03T14:54:57+00:00",
+  "generated_at_bogota": "2026-12-03T09:54:57-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3725.01,
-  "change_24h_pct": 2.52,
+  "price": 3750.0,
+  "change_24h_pct": 2.7,
   "bias": "neutral",
   "score": -2,
   "trend": {
@@ -463,9 +463,8 @@
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
-    "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila R2 en 3745.56 arriba y R1 en 3689.77 abajo."
+    "Vigila máx. 20 d en 3918.05 arriba y R2 en 3745.56 abajo."
   ],
   "sessions": [
     {
@@ -479,16 +478,20 @@
       "status": "en curso",
       "opens": "3:00 a. m.",
       "closes": "12:00 p. m.",
-      "high": 3738.81,
+      "high": 3768.0,
       "low": 3638.17,
-      "change_pct": 1.94,
-      "range": 100.64
+      "change_pct": 2.63,
+      "range": 129.83
     },
     {
       "name": "Nueva York",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "8:00 a. m.",
-      "closes": "5:00 p. m."
+      "closes": "5:00 p. m.",
+      "high": 3768.0,
+      "low": 3724.67,
+      "change_pct": 0.13,
+      "range": 43.33
     }
   ],
   "events_ok": true,
@@ -530,7 +533,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación -2 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3725.01 frente a EMA20 3690.7, EMA50 3854.44 y EMA200 4217.84 en diario.",
+    "Precio 3750.0 frente a EMA20 3690.7, EMA50 3854.44 y EMA200 4217.84 en diario.",
     "RSI(14): 41 en diario y 67 en 4h. ATR diario ≈ 89.86 USD.",
     "Volumen de ayer: 0.48× el promedio de 20 días.",
     "Pivote 3629.2; resistencias 3689.77 / 3745.56; soportes 3573.41 / 3512.84."

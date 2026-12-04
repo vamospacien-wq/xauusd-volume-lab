@@ -1,12 +1,12 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-04T03:53:47+00:00",
-  "generated_at_bogota": "2026-12-03T22:53:47-05:00",
+  "generated_at_utc": "2026-12-04T10:46:27+00:00",
+  "generated_at_bogota": "2026-12-04T05:46:27-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3675.1,
-  "change_24h_pct": 0.34,
+  "price": 3627.94,
+  "change_24h_pct": -2.67,
   "bias": "neutral",
-  "score": 1,
+  "score": -1,
   "trend": {
     "daily": "bajista",
     "h4": "alcista"
@@ -16,9 +16,9 @@
     "ema50": 3848.99,
     "ema200": 4211.86,
     "rsi_daily": 48.6,
-    "rsi_4h": 61.7,
+    "rsi_4h": 43.4,
     "atr_daily": 93.3,
-    "atr_4h": 38.25,
+    "atr_4h": 41.68,
     "volume_ratio": 2.05
   },
   "levels": {
@@ -39,20 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795478400000,
-        3626.28,
-        3670.51,
-        3620.25,
-        3625.3
-      ],
-      [
-        1795492800000,
-        3625.28,
-        3632.48,
-        3606.36,
-        3615.02
-      ],
       [
         1795507200000,
         3614.22,
@@ -458,32 +444,51 @@
         3746.22,
         3714.0,
         3715.51
+      ],
+      [
+        1796342400000,
+        3715.52,
+        3737.71,
+        3673.02,
+        3676.42
+      ],
+      [
+        1796356800000,
+        3676.24,
+        3677.59,
+        3615.76,
+        3616.01
       ]
     ]
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
-    "Asia: rango 3673.02–3737.71 (64.69 USD, -1.09%). El precio está dentro de ese rango.",
+    "Asia: rango 3614.59–3737.71 (123.12 USD, -2.45%). El precio está dentro de ese rango.",
+    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
-    "Sin eventos de USD de impacto alto hoy.",
-    "Vigila Pivote en 3704.5 arriba y S1 en 3640.99 abajo."
+    "Noticia de impacto alto: Average Hourly Earnings m/m (8:30 a. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
+    "Vigila mín. de ayer en 3629.98 arriba y S2 en 3566.48 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
       "high": 3737.71,
-      "low": 3673.02,
-      "change_pct": -1.09,
-      "range": 64.69
+      "low": 3614.59,
+      "change_pct": -2.45,
+      "range": 123.12
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3645.15,
+      "low": 3614.59,
+      "change_pct": 0.33,
+      "range": 30.56
     },
     {
       "name": "Nueva York",
@@ -495,44 +500,47 @@
   "events_ok": true,
   "events_today": [
     {
-      "time": "10:00 a. m.",
-      "title": "ISM Services PMI",
-      "impact": "Medium",
-      "forecast": "54.6",
-      "previous": "54.5"
-    }
-  ],
-  "events_upcoming": [
-    {
       "time": "8:30 a. m.",
       "title": "Average Hourly Earnings m/m",
       "impact": "High",
       "forecast": "0.3%",
-      "previous": "0.4%",
-      "day": "04/12"
+      "previous": "0.4%"
     },
     {
       "time": "8:30 a. m.",
       "title": "Non-Farm Employment Change",
       "impact": "High",
       "forecast": "92K",
-      "previous": "165K",
-      "day": "04/12"
+      "previous": "165K"
     },
     {
       "time": "8:30 a. m.",
       "title": "Unemployment Rate",
       "impact": "High",
       "forecast": "4.1%",
-      "previous": "4.1%",
-      "day": "04/12"
+      "previous": "4.1%"
+    },
+    {
+      "time": "10:00 a. m.",
+      "title": "Prelim UoM Consumer Sentiment",
+      "impact": "Medium",
+      "forecast": "53.4",
+      "previous": "51.0"
+    },
+    {
+      "time": "10:00 a. m.",
+      "title": "Prelim UoM Inflation Expectations",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "4.3%"
     }
   ],
+  "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3675.1 frente a EMA20 3693.06, EMA50 3848.99 y EMA200 4211.86 en diario.",
-    "RSI(14): 49 en diario y 62 en 4h. ATR diario ≈ 93.3 USD.",
+    "Sesgo neutral (puntuación -1 de ±6). Diario: tendencia bajista; 4h: alcista.",
+    "Precio 3627.94 frente a EMA20 3693.06, EMA50 3848.99 y EMA200 4211.86 en diario.",
+    "RSI(14): 49 en diario y 43 en 4h. ATR diario ≈ 93.3 USD.",
     "Volumen de ayer: 2.05× el promedio de 20 días.",
     "Pivote 3704.5; resistencias 3779.01 / 3842.52; soportes 3640.99 / 3566.48."
   ],

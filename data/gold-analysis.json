@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-05T03:33:52+00:00",
-  "generated_at_bogota": "2026-12-04T22:33:52-05:00",
+  "generated_at_utc": "2026-12-05T10:44:07+00:00",
+  "generated_at_bogota": "2026-12-05T05:44:07-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3765.89,
-  "change_24h_pct": 2.43,
+  "price": 3761.55,
+  "change_24h_pct": 3.6,
   "bias": "neutral",
   "score": 1,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3845.28,
     "ema200": 4206.29,
     "rsi_daily": 51.6,
-    "rsi_4h": 61.7,
+    "rsi_4h": 60.5,
     "atr_daily": 98.53,
-    "atr_4h": 48.85,
+    "atr_4h": 44.65,
     "volume_ratio": 2.38
   },
   "levels": {
@@ -39,20 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795564800000,
-        3547.61,
-        3568.64,
-        3530.53,
-        3542.35
-      ],
-      [
-        1795579200000,
-        3542.34,
-        3551.0,
-        3510.34,
-        3519.81
-      ],
       [
         1795593600000,
         3519.81,
@@ -458,32 +444,51 @@
         3781.12,
         3721.28,
         3754.38
+      ],
+      [
+        1796428800000,
+        3754.38,
+        3773.11,
+        3751.06,
+        3764.53
+      ],
+      [
+        1796443200000,
+        3764.54,
+        3765.59,
+        3750.69,
+        3752.0
       ]
     ]
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
-    "Asia: rango 3751.06–3773.11 (22.05 USD, +0.31%). El precio está dentro de ese rango.",
+    "Asia: rango 3749.84–3773.11 (23.27 USD, +0.12%). El precio está dentro de ese rango.",
+    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
-    "Noticia de impacto alto: Average Hourly Earnings m/m (8:30 a. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
+    "Sin eventos de USD de impacto alto hoy.",
     "Vigila máx. de ayer en 3781.12 arriba y Pivote en 3716.7 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
       "high": 3773.11,
-      "low": 3751.06,
-      "change_pct": 0.31,
-      "range": 22.05
+      "low": 3749.84,
+      "change_pct": 0.12,
+      "range": 23.27
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3765.54,
+      "low": 3749.84,
+      "change_pct": 0.25,
+      "range": 15.7
     },
     {
       "name": "Nueva York",
@@ -493,49 +498,13 @@
     }
   ],
   "events_ok": true,
-  "events_today": [
-    {
-      "time": "8:30 a. m.",
-      "title": "Average Hourly Earnings m/m",
-      "impact": "High",
-      "forecast": "0.3%",
-      "previous": "0.4%"
-    },
-    {
-      "time": "8:30 a. m.",
-      "title": "Non-Farm Employment Change",
-      "impact": "High",
-      "forecast": "92K",
-      "previous": "165K"
-    },
-    {
-      "time": "8:30 a. m.",
-      "title": "Unemployment Rate",
-      "impact": "High",
-      "forecast": "4.1%",
-      "previous": "4.1%"
-    },
-    {
-      "time": "10:00 a. m.",
-      "title": "Prelim UoM Consumer Sentiment",
-      "impact": "Medium",
-      "forecast": "53.4",
-      "previous": "51.0"
-    },
-    {
-      "time": "10:00 a. m.",
-      "title": "Prelim UoM Inflation Expectations",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "4.3%"
-    }
-  ],
+  "events_today": [],
   "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3765.89 frente a EMA20 3698.9, EMA50 3845.28 y EMA200 4206.29 en diario.",
-    "RSI(14): 52 en diario y 62 en 4h. ATR diario ≈ 98.53 USD.",
+    "Precio 3761.55 frente a EMA20 3698.9, EMA50 3845.28 y EMA200 4206.29 en diario.",
+    "RSI(14): 52 en diario y 60 en 4h. ATR diario ≈ 98.53 USD.",
     "Volumen de ayer: 2.38× el promedio de 20 días.",
     "Pivote 3716.7; resistencias 3818.8 / 3883.23; soportes 3652.27 / 3550.17."
   ],

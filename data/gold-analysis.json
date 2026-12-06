@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-06T17:20:20+00:00",
-  "generated_at_bogota": "2026-12-06T12:20:20-05:00",
+  "generated_at_utc": "2026-12-06T19:43:34+00:00",
+  "generated_at_bogota": "2026-12-06T14:43:34-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3766.49,
-  "change_24h_pct": 0.36,
+  "price": 3773.34,
+  "change_24h_pct": 0.57,
   "bias": "neutral",
   "score": 1,
   "trend": {
@@ -464,7 +464,7 @@
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila R1 en 3769.93 arriba y Pivote en 3757.11 abajo."
+    "Vigila R2 en 3785.94 arriba y máx. de ayer en 3773.11 abajo."
   ],
   "sessions": [
     {
@@ -488,10 +488,10 @@
       "status": "en curso",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
-      "high": 3767.23,
+      "high": 3779.23,
       "low": 3757.81,
-      "change_pct": 0.21,
-      "range": 9.42
+      "change_pct": 0.39,
+      "range": 21.42
     }
   ],
   "events_ok": true,
@@ -533,7 +533,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3766.49 frente a EMA20 3704.14, EMA50 3841.7 y EMA200 4200.99 en diario.",
+    "Precio 3773.34 frente a EMA20 3704.14, EMA50 3841.7 y EMA200 4200.99 en diario.",
     "RSI(14): 52 en diario y 62 en 4h. ATR diario ≈ 93.55 USD.",
     "Volumen de ayer: 1.38× el promedio de 20 días.",
     "Pivote 3757.11; resistencias 3769.93 / 3785.94; soportes 3741.1 / 3728.28."

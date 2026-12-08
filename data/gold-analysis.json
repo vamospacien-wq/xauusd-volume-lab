@@ -1,12 +1,12 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-08T19:56:36+00:00",
-  "generated_at_bogota": "2026-12-08T14:56:36-05:00",
+  "generated_at_utc": "2026-12-08T23:48:55+00:00",
+  "generated_at_bogota": "2026-12-08T18:48:55-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3743.57,
-  "change_24h_pct": -0.08,
+  "price": 3735.55,
+  "change_24h_pct": -0.6,
   "bias": "neutral",
-  "score": 1,
+  "score": -1,
   "trend": {
     "daily": "bajista",
     "h4": "alcista"
@@ -16,9 +16,9 @@
     "ema50": 3836.19,
     "ema200": 4190.79,
     "rsi_daily": 51.6,
-    "rsi_4h": 55.8,
+    "rsi_4h": 51.3,
     "atr_daily": 88.18,
-    "atr_4h": 30.25,
+    "atr_4h": 29.68,
     "volume_ratio": 1.22
   },
   "levels": {
@@ -39,13 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795881600000,
-        3646.3,
-        3646.95,
-        3643.1,
-        3646.95
-      ],
       [
         1795896000000,
         3646.95,
@@ -458,6 +451,13 @@
         3778.0,
         3737.17,
         3756.06
+      ],
+      [
+        1796745600000,
+        3756.38,
+        3764.47,
+        3742.24,
+        3743.19
       ]
     ]
   },
@@ -475,23 +475,19 @@
     },
     {
       "name": "Londres",
-      "status": "cerrada",
+      "status": "pendiente",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m.",
-      "high": 3778.0,
-      "low": 3737.17,
-      "change_pct": -0.26,
-      "range": 40.83
+      "closes": "12:00 p. m."
     },
     {
       "name": "Nueva York",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3778.0,
-      "low": 3737.17,
-      "change_pct": -0.21,
-      "range": 40.83
+      "low": 3736.46,
+      "change_pct": -0.32,
+      "range": 41.54
     }
   ],
   "events_ok": true,
@@ -556,9 +552,9 @@
   ],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3743.57 frente a EMA20 3716.03, EMA50 3836.19 y EMA200 4190.79 en diario.",
-    "RSI(14): 52 en diario y 56 en 4h. ATR diario ≈ 88.18 USD.",
+    "Sesgo neutral (puntuación -1 de ±6). Diario: tendencia bajista; 4h: alcista.",
+    "Precio 3735.55 frente a EMA20 3716.03, EMA50 3836.19 y EMA200 4190.79 en diario.",
+    "RSI(14): 52 en diario y 51 en 4h. ATR diario ≈ 88.18 USD.",
     "Volumen de ayer: 1.22× el promedio de 20 días.",
     "Pivote 3757.59; resistencias 3793.39 / 3828.52; soportes 3722.46 / 3686.66."
   ],

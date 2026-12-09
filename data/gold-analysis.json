@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-09T11:30:55+00:00",
-  "generated_at_bogota": "2026-12-09T06:30:55-05:00",
+  "generated_at_utc": "2026-12-09T14:22:26+00:00",
+  "generated_at_bogota": "2026-12-09T09:22:26-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3756.71,
-  "change_24h_pct": -0.13,
+  "price": 3760.69,
+  "change_24h_pct": -0.17,
   "bias": "neutral",
   "score": 1,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3832.11,
     "ema200": 4185.62,
     "rsi_daily": 49.2,
-    "rsi_4h": 52.3,
+    "rsi_4h": 54.6,
     "atr_daily": 85.19,
-    "atr_4h": 30.01,
+    "atr_4h": 30.07,
     "volume_ratio": 0.63
   },
   "levels": {
@@ -39,13 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795939200000,
-        3650.01,
-        3650.39,
-        3640.13,
-        3647.52
-      ],
       [
         1795953600000,
         3647.52,
@@ -458,27 +451,27 @@
         3765.3,
         3730.75,
         3748.05
+      ],
+      [
+        1796803200000,
+        3747.38,
+        3766.65,
+        3735.76,
+        3755.97
       ]
     ]
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
-    "Asia: rango 3716.99–3765.3 (48.31 USD, +0.60%). El precio está dentro de ese rango.",
-    "Londres rompió al alza el máximo asiático.",
-    "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
     "Noticia de impacto alto: Federal Funds Rate (2:00 p. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
     "Vigila R1 en 3762.93 arriba y Pivote en 3747.31 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "cerrada",
+      "status": "pendiente",
       "opens": "7:00 p. m.",
-      "closes": "4:00 a. m.",
-      "high": 3765.3,
-      "low": 3716.99,
-      "change_pct": 0.6,
-      "range": 48.31
+      "closes": "4:00 a. m."
     },
     {
       "name": "Londres",
@@ -487,14 +480,18 @@
       "closes": "12:00 p. m.",
       "high": 3766.65,
       "low": 3735.76,
-      "change_pct": 0.25,
+      "change_pct": 0.36,
       "range": 30.89
     },
     {
       "name": "Nueva York",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "8:00 a. m.",
-      "closes": "5:00 p. m."
+      "closes": "5:00 p. m.",
+      "high": 3763.17,
+      "low": 3749.08,
+      "change_pct": 0.13,
+      "range": 14.09
     }
   ],
   "events_ok": true,
@@ -565,8 +562,8 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3756.71 frente a EMA20 3717.58, EMA50 3832.11 y EMA200 4185.62 en diario.",
-    "RSI(14): 49 en diario y 52 en 4h. ATR diario ≈ 85.19 USD.",
+    "Precio 3760.69 frente a EMA20 3717.58, EMA50 3832.11 y EMA200 4185.62 en diario.",
+    "RSI(14): 49 en diario y 55 en 4h. ATR diario ≈ 85.19 USD.",
     "Volumen de ayer: 0.63× el promedio de 20 días.",
     "Pivote 3747.31; resistencias 3762.93 / 3793.63; soportes 3716.61 / 3700.99."
   ],

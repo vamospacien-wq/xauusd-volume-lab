@@ -1,12 +1,12 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-09T03:54:00+00:00",
-  "generated_at_bogota": "2026-12-08T22:54:00-05:00",
+  "generated_at_utc": "2026-12-09T11:30:55+00:00",
+  "generated_at_bogota": "2026-12-09T06:30:55-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3754.63,
-  "change_24h_pct": -0.35,
+  "price": 3756.71,
+  "change_24h_pct": -0.13,
   "bias": "neutral",
-  "score": -1,
+  "score": 1,
   "trend": {
     "daily": "bajista",
     "h4": "alcista"
@@ -16,9 +16,9 @@
     "ema50": 3832.11,
     "ema200": 4185.62,
     "rsi_daily": 49.2,
-    "rsi_4h": 47.8,
+    "rsi_4h": 52.3,
     "atr_daily": 85.19,
-    "atr_4h": 28.77,
+    "atr_4h": 30.01,
     "volume_ratio": 0.63
   },
   "levels": {
@@ -39,20 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1795910400000,
-        3652.41,
-        3654.46,
-        3650.61,
-        3650.67
-      ],
-      [
-        1795924800000,
-        3650.67,
-        3652.97,
-        3650.0,
-        3650.01
-      ],
       [
         1795939200000,
         3650.01,
@@ -458,32 +444,51 @@
         3748.6,
         3731.68,
         3732.24
+      ],
+      [
+        1796774400000,
+        3732.87,
+        3758.24,
+        3716.99,
+        3757.94
+      ],
+      [
+        1796788800000,
+        3757.95,
+        3765.3,
+        3730.75,
+        3748.05
       ]
     ]
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
-    "Asia: rango 3716.99–3756.98 (39.99 USD, +0.58%). El precio está dentro de ese rango.",
+    "Asia: rango 3716.99–3765.3 (48.31 USD, +0.60%). El precio está dentro de ese rango.",
+    "Londres rompió al alza el máximo asiático.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
-    "Sin eventos de USD de impacto alto hoy.",
+    "Noticia de impacto alto: Federal Funds Rate (2:00 p. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
     "Vigila R1 en 3762.93 arriba y Pivote en 3747.31 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
-      "high": 3756.98,
+      "high": 3765.3,
       "low": 3716.99,
-      "change_pct": 0.58,
-      "range": 39.99
+      "change_pct": 0.6,
+      "range": 48.31
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3766.65,
+      "low": 3735.76,
+      "change_pct": 0.25,
+      "range": 30.89
     },
     {
       "name": "Nueva York",
@@ -495,46 +500,35 @@
   "events_ok": true,
   "events_today": [
     {
-      "time": "9:30 a. m.",
-      "title": "Treasury Sec Bessent Speaks",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": ""
-    }
-  ],
-  "events_upcoming": [
-    {
       "time": "2:00 p. m.",
       "title": "Federal Funds Rate",
       "impact": "High",
       "forecast": "4.25%",
-      "previous": "4.00%",
-      "day": "09/12"
+      "previous": "4.00%"
     },
     {
       "time": "2:00 p. m.",
       "title": "FOMC Economic Projections",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "day": "09/12"
+      "previous": ""
     },
     {
       "time": "2:00 p. m.",
       "title": "FOMC Statement",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "day": "09/12"
+      "previous": ""
     },
     {
       "time": "2:30 p. m.",
       "title": "FOMC Press Conference",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "day": "09/12"
-    },
+      "previous": ""
+    }
+  ],
+  "events_upcoming": [
     {
       "time": "8:30 a. m.",
       "title": "Core CPI m/m",
@@ -550,13 +544,29 @@
       "forecast": "2.9%",
       "previous": "2.6%",
       "day": "10/12"
+    },
+    {
+      "time": "8:30 a. m.",
+      "title": "CPI m/m",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.4%",
+      "day": "10/12"
+    },
+    {
+      "time": "8:30 a. m.",
+      "title": "CPI y/y",
+      "impact": "High",
+      "forecast": "3.7%",
+      "previous": "3.7%",
+      "day": "10/12"
     }
   ],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo neutral (puntuación -1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3754.63 frente a EMA20 3717.58, EMA50 3832.11 y EMA200 4185.62 en diario.",
-    "RSI(14): 49 en diario y 48 en 4h. ATR diario ≈ 85.19 USD.",
+    "Sesgo neutral (puntuación +1 de ±6). Diario: tendencia bajista; 4h: alcista.",
+    "Precio 3756.71 frente a EMA20 3717.58, EMA50 3832.11 y EMA200 4185.62 en diario.",
+    "RSI(14): 49 en diario y 52 en 4h. ATR diario ≈ 85.19 USD.",
     "Volumen de ayer: 0.63× el promedio de 20 días.",
     "Pivote 3747.31; resistencias 3762.93 / 3793.63; soportes 3716.61 / 3700.99."
   ],

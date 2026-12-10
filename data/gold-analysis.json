@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-10T20:17:25+00:00",
-  "generated_at_bogota": "2026-12-10T15:17:25-05:00",
+  "generated_at_utc": "2026-12-10T23:58:19+00:00",
+  "generated_at_bogota": "2026-12-10T18:58:19-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3686.89,
-  "change_24h_pct": -3.6,
+  "price": 3650.89,
+  "change_24h_pct": -3.88,
   "bias": "neutral",
   "score": -1,
   "trend": {
@@ -481,13 +481,13 @@
     },
     {
       "name": "Nueva York",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3815.73,
-      "low": 3681.33,
-      "change_pct": -1.86,
-      "range": 134.4
+      "low": 3668.29,
+      "change_pct": -2.31,
+      "range": 147.44
     }
   ],
   "events_ok": true,
@@ -525,7 +525,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación -1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3686.89 frente a EMA20 3725.25, EMA50 3830.78 y EMA200 4181.15 en diario.",
+    "Precio 3650.89 frente a EMA20 3725.25, EMA50 3830.78 y EMA200 4181.15 en diario.",
     "RSI(14): 55 en diario y 38 en 4h. ATR diario ≈ 88.5 USD.",
     "Volumen de ayer: 0.89× el promedio de 20 días.",
     "Pivote 3774.58; resistencias 3852.1 / 3906.08; soportes 3720.6 / 3643.08."

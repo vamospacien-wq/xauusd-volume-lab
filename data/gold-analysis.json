@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-10T18:02:25+00:00",
-  "generated_at_bogota": "2026-12-10T13:02:25-05:00",
+  "generated_at_utc": "2026-12-10T20:17:25+00:00",
+  "generated_at_bogota": "2026-12-10T15:17:25-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3709.33,
-  "change_24h_pct": -1.39,
+  "price": 3686.89,
+  "change_24h_pct": -3.6,
   "bias": "neutral",
   "score": -1,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3830.78,
     "ema200": 4181.15,
     "rsi_daily": 54.9,
-    "rsi_4h": 44.0,
+    "rsi_4h": 37.6,
     "atr_daily": 88.5,
-    "atr_4h": 45.19,
+    "atr_4h": 46.27,
     "volume_ratio": 0.89
   },
   "levels": {
@@ -39,13 +39,6 @@
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1796054400000,
-        3634.4,
-        3637.34,
-        3617.56,
-        3623.77
-      ],
       [
         1796068800000,
         3623.76,
@@ -458,13 +451,20 @@
         3815.73,
         3713.88,
         3722.07
+      ],
+      [
+        1796918400000,
+        3721.03,
+        3741.65,
+        3681.33,
+        3684.21
       ]
     ]
   },
   "plan": [
     "Sin sesgo claro: espera una ruptura confirmada de los niveles antes de actuar.",
     "Noticia de impacto alto: Core CPI m/m (8:30 a. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
-    "Vigila S1 en 3720.6 arriba y mín. de ayer en 3697.05 abajo."
+    "Vigila mín. de ayer en 3697.05 arriba y S2 en 3643.08 abajo."
   ],
   "sessions": [
     {
@@ -475,13 +475,9 @@
     },
     {
       "name": "Londres",
-      "status": "cerrada",
+      "status": "pendiente",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m.",
-      "high": 3815.73,
-      "low": 3712.57,
-      "change_pct": -0.63,
-      "range": 103.16
+      "closes": "12:00 p. m."
     },
     {
       "name": "Nueva York",
@@ -489,9 +485,9 @@
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3815.73,
-      "low": 3700.0,
-      "change_pct": -1.27,
-      "range": 115.73
+      "low": 3681.33,
+      "change_pct": -1.86,
+      "range": 134.4
     }
   ],
   "events_ok": true,
@@ -529,8 +525,8 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo neutral (puntuación -1 de ±6). Diario: tendencia bajista; 4h: alcista.",
-    "Precio 3709.33 frente a EMA20 3725.25, EMA50 3830.78 y EMA200 4181.15 en diario.",
-    "RSI(14): 55 en diario y 44 en 4h. ATR diario ≈ 88.5 USD.",
+    "Precio 3686.89 frente a EMA20 3725.25, EMA50 3830.78 y EMA200 4181.15 en diario.",
+    "RSI(14): 55 en diario y 38 en 4h. ATR diario ≈ 88.5 USD.",
     "Volumen de ayer: 0.89× el promedio de 20 días.",
     "Pivote 3774.58; resistencias 3852.1 / 3906.08; soportes 3720.6 / 3643.08."
   ],

@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-11T20:15:28+00:00",
-  "generated_at_bogota": "2026-12-11T15:15:28-05:00",
+  "generated_at_utc": "2026-12-11T23:55:08+00:00",
+  "generated_at_bogota": "2026-12-11T18:55:08-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3697.84,
-  "change_24h_pct": 0.5,
+  "price": 3703.77,
+  "change_24h_pct": 1.44,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3697.84,
-    "sl": 3743.11,
-    "tp1": 3629.93,
-    "tp2": 3584.66,
+    "entry": 3703.77,
+    "sl": 3749.04,
+    "tp1": 3635.86,
+    "tp2": 3590.59,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -487,13 +487,13 @@
     },
     {
       "name": "Nueva York",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
-      "high": 3709.35,
+      "high": 3711.0,
       "low": 3663.0,
-      "change_pct": 0.14,
-      "range": 46.35
+      "change_pct": 0.48,
+      "range": 48.0
     }
   ],
   "events_ok": true,
@@ -510,7 +510,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3697.84 frente a EMA20 3718.21, EMA50 3823.75 y EMA200 4175.18 en diario.",
+    "Precio 3703.77 frente a EMA20 3718.21, EMA50 3823.75 y EMA200 4175.18 en diario.",
     "RSI(14): 43 en diario y 47 en 4h. ATR diario ≈ 93.98 USD.",
     "Volumen de ayer: 0.57× el promedio de 20 días.",
     "Pivote 3705.88; resistencias 3761.2 / 3871.04; soportes 3596.04 / 3540.72."

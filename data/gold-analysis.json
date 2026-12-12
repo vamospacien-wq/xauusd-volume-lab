@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-12T17:33:03+00:00",
-  "generated_at_bogota": "2026-12-12T12:33:03-05:00",
+  "generated_at_utc": "2026-12-12T20:13:10+00:00",
+  "generated_at_bogota": "2026-12-12T15:13:10-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3709.58,
-  "change_24h_pct": 0.36,
+  "price": 3709.38,
+  "change_24h_pct": 0.32,
   "bias": "bajista",
   "score": -5,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3819.04,
     "ema200": 4169.62,
     "rsi_daily": 47.6,
-    "rsi_4h": 48.3,
+    "rsi_4h": 48.7,
     "atr_daily": 93.67,
-    "atr_4h": 33.54,
+    "atr_4h": 31.37,
     "volume_ratio": 0.4
   },
   "levels": {
@@ -35,23 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3709.58,
-    "sl": 3743.12,
-    "tp1": 3659.26,
-    "tp2": 3625.72,
+    "entry": 3709.38,
+    "sl": 3740.75,
+    "tp1": 3662.32,
+    "tp2": 3630.95,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1796227200000,
-        3642.23,
-        3658.08,
-        3631.84,
-        3655.06
-      ],
       [
         1796241600000,
         3655.06,
@@ -464,6 +457,13 @@
         3708.33,
         3701.69,
         3708.09
+      ],
+      [
+        1797091200000,
+        3708.08,
+        3711.0,
+        3707.87,
+        3709.82
       ]
     ]
   },
@@ -481,13 +481,9 @@
     },
     {
       "name": "Londres",
-      "status": "cerrada",
+      "status": "pendiente",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m.",
-      "high": 3711.0,
-      "low": 3701.09,
-      "change_pct": 0.03,
-      "range": 9.91
+      "closes": "12:00 p. m."
     },
     {
       "name": "Nueva York",
@@ -506,8 +502,8 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -5 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3709.58 frente a EMA20 3716.84, EMA50 3819.04 y EMA200 4169.62 en diario.",
-    "RSI(14): 48 en diario y 48 en 4h. ATR diario ≈ 93.67 USD.",
+    "Precio 3709.38 frente a EMA20 3716.84, EMA50 3819.04 y EMA200 4169.62 en diario.",
+    "RSI(14): 48 en diario y 49 en 4h. ATR diario ≈ 93.67 USD.",
     "Volumen de ayer: 0.40× el promedio de 20 días.",
     "Pivote 3682.65; resistencias 3738.02 / 3772.27; soportes 3648.4 / 3593.03."
   ],

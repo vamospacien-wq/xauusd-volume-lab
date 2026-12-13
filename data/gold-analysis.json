@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-13T20:13:10+00:00",
-  "generated_at_bogota": "2026-12-13T15:13:10-05:00",
+  "generated_at_utc": "2026-12-13T23:50:07+00:00",
+  "generated_at_bogota": "2026-12-13T18:50:07-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3708.53,
-  "change_24h_pct": -0.02,
+  "price": 3711.22,
+  "change_24h_pct": 0.15,
   "bias": "bajista",
   "score": -5,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3708.53,
-    "sl": 3730.24,
-    "tp1": 3675.96,
-    "tp2": 3654.25,
+    "entry": 3711.22,
+    "sl": 3732.93,
+    "tp1": 3678.65,
+    "tp2": 3656.94,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -470,7 +470,7 @@
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila R1 en 3710.68 arriba y Pivote en 3705.88 abajo."
+    "Vigila R2 en 3715.87 arriba y máx. de ayer en 3711.08 abajo."
   ],
   "sessions": [
     {
@@ -487,13 +487,13 @@
     },
     {
       "name": "Nueva York",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3712.0,
-      "low": 3705.77,
-      "change_pct": 0.03,
-      "range": 6.23
+      "low": 3702.33,
+      "change_pct": -0.05,
+      "range": 9.67
     }
   ],
   "events_ok": true,
@@ -535,7 +535,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -5 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3708.53 frente a EMA20 3715.76, EMA50 3814.59 y EMA200 4164.26 en diario.",
+    "Precio 3711.22 frente a EMA20 3715.76, EMA50 3814.59 y EMA200 4164.26 en diario.",
     "RSI(14): 48 en diario y 48 en 4h. ATR diario ≈ 87.69 USD.",
     "Volumen de ayer: 0.08× el promedio de 20 días.",
     "Pivote 3705.88; resistencias 3710.68 / 3715.87; soportes 3700.69 / 3695.89."

@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-17T17:12:57+00:00",
-  "generated_at_bogota": "2026-12-17T12:12:57-05:00",
+  "generated_at_utc": "2026-12-17T19:33:07+00:00",
+  "generated_at_bogota": "2026-12-17T14:33:07-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3673.06,
-  "change_24h_pct": 1.68,
+  "price": 3688.6,
+  "change_24h_pct": 1.54,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3673.06,
-    "sl": 3700.05,
-    "tp1": 3632.57,
-    "tp2": 3605.57,
+    "entry": 3688.6,
+    "sl": 3715.59,
+    "tp1": 3648.11,
+    "tp2": 3621.11,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -470,7 +470,7 @@
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila máx. de ayer en 3687.99 arriba y Pivote en 3644.92 abajo."
+    "Vigila R1 en 3689.85 arriba y máx. de ayer en 3687.99 abajo."
   ],
   "sessions": [
     {
@@ -494,10 +494,10 @@
       "status": "en curso",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
-      "high": 3683.77,
+      "high": 3701.87,
       "low": 3647.3,
-      "change_pct": -0.05,
-      "range": 36.47
+      "change_pct": 0.37,
+      "range": 54.57
     }
   ],
   "events_ok": true,
@@ -514,7 +514,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3673.06 frente a EMA20 3700.69, EMA50 3793.4 y EMA200 4142.17 en diario.",
+    "Precio 3688.6 frente a EMA20 3700.69, EMA50 3793.4 y EMA200 4142.17 en diario.",
     "RSI(14): 44 en diario y 46 en 4h. ATR diario ≈ 82.76 USD.",
     "Volumen de ayer: 0.62× el promedio de 20 días.",
     "Pivote 3644.92; resistencias 3689.85 / 3732.91; soportes 3601.86 / 3556.93."

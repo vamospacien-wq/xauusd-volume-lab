@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-17T03:11:00+00:00",
-  "generated_at_bogota": "2026-12-16T22:11:00-05:00",
+  "generated_at_utc": "2026-12-17T10:28:45+00:00",
+  "generated_at_bogota": "2026-12-17T05:28:45-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3659.96,
-  "change_24h_pct": -0.41,
+  "price": 3662.83,
+  "change_24h_pct": 0.7,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3793.4,
     "ema200": 4142.17,
     "rsi_daily": 43.9,
-    "rsi_4h": 42.9,
+    "rsi_4h": 47.5,
     "atr_daily": 82.76,
-    "atr_4h": 28.19,
+    "atr_4h": 27.09,
     "volume_ratio": 0.62
   },
   "levels": {
@@ -35,30 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3659.96,
-    "sl": 3688.15,
-    "tp1": 3617.67,
-    "tp2": 3589.48,
+    "entry": 3662.83,
+    "sl": 3689.92,
+    "tp1": 3622.19,
+    "tp2": 3595.1,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1796601600000,
-        3781.95,
-        3792.72,
-        3724.92,
-        3738.02
-      ],
-      [
-        1796616000000,
-        3738.01,
-        3746.54,
-        3726.19,
-        3739.29
-      ],
       [
         1796630400000,
         3739.3,
@@ -464,32 +450,51 @@
         3662.2,
         3629.2,
         3646.78
+      ],
+      [
+        1797465600000,
+        3646.79,
+        3670.52,
+        3639.88,
+        3663.55
+      ],
+      [
+        1797480000000,
+        3663.2,
+        3670.0,
+        3659.51,
+        3663.83
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
-    "Asia: rango 3639.88–3670.52 (30.64 USD, +0.36%). El precio está dentro de ese rango.",
+    "Asia: rango 3639.88–3670.52 (30.64 USD, +0.43%). El precio está dentro de ese rango.",
+    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
-    "Noticia de impacto alto: Core Retail Sales m/m (8:30 a. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
+    "Sin eventos de USD de impacto alto hoy.",
     "Vigila máx. de ayer en 3687.99 arriba y Pivote en 3644.92 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
       "high": 3670.52,
       "low": 3639.88,
-      "change_pct": 0.36,
+      "change_pct": 0.43,
       "range": 30.64
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3669.99,
+      "low": 3654.46,
+      "change_pct": -0.03,
+      "range": 15.53
     },
     {
       "name": "Nueva York",
@@ -502,25 +507,18 @@
   "events_today": [
     {
       "time": "8:30 a. m.",
-      "title": "Core Retail Sales m/m",
-      "impact": "High",
-      "forecast": "-0.1%",
-      "previous": "0.6%"
-    },
-    {
-      "time": "8:30 a. m.",
-      "title": "Retail Sales m/m",
-      "impact": "High",
-      "forecast": "0.0%",
-      "previous": "0.2%"
+      "title": "Philly Fed Manufacturing Index",
+      "impact": "Medium",
+      "forecast": "12.3",
+      "previous": "6.3"
     }
   ],
   "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3659.96 frente a EMA20 3700.69, EMA50 3793.4 y EMA200 4142.17 en diario.",
-    "RSI(14): 44 en diario y 43 en 4h. ATR diario ≈ 82.76 USD.",
+    "Precio 3662.83 frente a EMA20 3700.69, EMA50 3793.4 y EMA200 4142.17 en diario.",
+    "RSI(14): 44 en diario y 48 en 4h. ATR diario ≈ 82.76 USD.",
     "Volumen de ayer: 0.62× el promedio de 20 días.",
     "Pivote 3644.92; resistencias 3689.85 / 3732.91; soportes 3601.86 / 3556.93."
   ],

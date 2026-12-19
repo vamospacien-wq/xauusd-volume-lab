@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-19T03:07:30+00:00",
-  "generated_at_bogota": "2026-12-18T22:07:30-05:00",
+  "generated_at_utc": "2026-12-19T10:18:30+00:00",
+  "generated_at_bogota": "2026-12-19T05:18:30-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3635.65,
-  "change_24h_pct": -0.74,
+  "price": 3635.81,
+  "change_24h_pct": 0.05,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3782.63,
     "ema200": 4130.57,
     "rsi_daily": 43.3,
-    "rsi_4h": 42.4,
+    "rsi_4h": 43.3,
     "atr_daily": 81.54,
-    "atr_4h": 27.01,
+    "atr_4h": 24.3,
     "volume_ratio": 0.48
   },
   "levels": {
@@ -35,30 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3635.65,
-    "sl": 3662.66,
-    "tp1": 3595.13,
-    "tp2": 3568.12,
+    "entry": 3635.81,
+    "sl": 3660.11,
+    "tp1": 3599.36,
+    "tp2": 3575.06,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1796774400000,
-        3732.87,
-        3758.24,
-        3716.99,
-        3757.94
-      ],
-      [
-        1796788800000,
-        3757.95,
-        3765.3,
-        3730.75,
-        3748.05
-      ],
       [
         1796803200000,
         3747.38,
@@ -464,12 +450,27 @@
         3639.52,
         3626.38,
         3634.05
+      ],
+      [
+        1797638400000,
+        3634.06,
+        3638.37,
+        3631.29,
+        3637.47
+      ],
+      [
+        1797652800000,
+        3637.47,
+        3641.55,
+        3633.96,
+        3636.6
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
-    "Asia: rango 3631.29–3638.37 (7.08 USD, +0.04%). El precio está dentro de ese rango.",
+    "Asia: rango 3631.29–3641.55 (10.26 USD, +0.06%). El precio está dentro de ese rango.",
+    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
     "Sin eventos de USD de impacto alto hoy.",
     "Vigila Pivote en 3647.28 arriba y mín. de ayer en 3611.43 abajo."
@@ -477,19 +478,23 @@
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
-      "high": 3638.37,
+      "high": 3641.55,
       "low": 3631.29,
-      "change_pct": 0.04,
-      "range": 7.08
+      "change_pct": 0.06,
+      "range": 10.26
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3637.26,
+      "low": 3635.09,
+      "change_pct": -0.02,
+      "range": 2.17
     },
     {
       "name": "Nueva York",
@@ -499,28 +504,13 @@
     }
   ],
   "events_ok": true,
-  "events_today": [
-    {
-      "time": "10:00 a. m.",
-      "title": "Revised UoM Consumer Sentiment",
-      "impact": "Medium",
-      "forecast": "55.8",
-      "previous": "55.7"
-    },
-    {
-      "time": "10:00 a. m.",
-      "title": "Revised UoM Inflation Expectations",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "3.5%"
-    }
-  ],
+  "events_today": [],
   "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3635.65 frente a EMA20 3691.99, EMA50 3782.63 y EMA200 4130.57 en diario.",
-    "RSI(14): 43 en diario y 42 en 4h. ATR diario ≈ 81.54 USD.",
+    "Precio 3635.81 frente a EMA20 3691.99, EMA50 3782.63 y EMA200 4130.57 en diario.",
+    "RSI(14): 43 en diario y 43 en 4h. ATR diario ≈ 81.54 USD.",
     "Volumen de ayer: 0.48× el promedio de 20 días.",
     "Pivote 3647.28; resistencias 3683.14 / 3732.22; soportes 3598.2 / 3562.34."
   ],

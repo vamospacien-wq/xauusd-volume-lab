@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-23T17:20:37+00:00",
-  "generated_at_bogota": "2026-12-23T12:20:37-05:00",
+  "generated_at_utc": "2026-12-23T19:37:51+00:00",
+  "generated_at_bogota": "2026-12-23T14:37:51-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3583.05,
-  "change_24h_pct": 0.36,
+  "price": 3587.48,
+  "change_24h_pct": 0.27,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3583.05,
-    "sl": 3605.21,
-    "tp1": 3549.8,
-    "tp2": 3527.64,
+    "entry": 3587.48,
+    "sl": 3609.64,
+    "tp1": 3554.23,
+    "tp2": 3532.07,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -470,7 +470,7 @@
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
     "Noticia de impacto alto: Core PCE Price Index m/m (8:30 a. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
-    "Vigila Pivote en 3586.34 arriba y S1 en 3561.55 abajo."
+    "Vigila máx. de ayer en 3611.12 arriba y Pivote en 3586.34 abajo."
   ],
   "sessions": [
     {
@@ -494,10 +494,10 @@
       "status": "en curso",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
-      "high": 3591.6,
+      "high": 3592.73,
       "low": 3553.12,
-      "change_pct": -0.04,
-      "range": 38.48
+      "change_pct": 0.08,
+      "range": 39.61
     }
   ],
   "events_ok": true,
@@ -528,7 +528,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3583.05 frente a EMA20 3668.29, EMA50 3758.81 y EMA200 4106.53 en diario.",
+    "Precio 3587.48 frente a EMA20 3668.29, EMA50 3758.81 y EMA200 4106.53 en diario.",
     "RSI(14): 40 en diario y 34 en 4h. ATR diario ≈ 71.74 USD.",
     "Volumen de ayer: 0.51× el promedio de 20 días.",
     "Pivote 3586.34; resistencias 3617.51 / 3642.3; soportes 3561.55 / 3530.38."

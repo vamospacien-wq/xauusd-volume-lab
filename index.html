@@ -303,6 +303,8 @@ body.live-expanded{overflow:hidden;overscroll-behavior:none;position:fixed;width
   <div class="status" id="status" style="margin-top:12px">Esperando un CSV. Los datos de ejemplo son sintéticos y solo sirven para probar la interfaz.</div><div class="hint" id="sessionStatus" role="status" aria-live="polite" style="margin-top:8px">Preparando guardado local de la sesión…</div>
  </section>
  <section class="panel"><h2>2 · Reglas de señal</h2>
+  <div class="field"><label for="strategy">Estrategia</label><select id="strategy"><option value="impulse" selected>Impulso + retroceso Fibonacci (50–61,8 %)</option><option value="div">Divergencia de volumen</option></select></div>
+  <div class="hint"><b>Impulso + Fibonacci:</b> vela a favor con el mayor volumen de la ventana (y 1,5× el promedio), impulso de al menos 3 ATR, retroceso al 50 % con volumen más bajo y primera vela de confirmación entre 38,2 y 61,8 %. Entrada en la apertura siguiente, stop bajo el 100 % (sobre él en ventas) y objetivo según R:R.</div>
   <div class="field"><label for="divBars">Ventana de comparación (velas anteriores, editable)</label><input id="divBars" type="number" min="2" max="500" step="1" value="20"></div>
   <div class="hint"><b>Patrón de divergencia M15:</b> se buscan únicamente velas candidatas que sean la más pequeña de su ventana, midiendo el rango completo desde la mecha inferior hasta la superior. Para validar el volumen, se compara esa candidata solo con las velas anteriores cuyo rango sea mayor que el suyo, sin exigir un tamaño mínimo, múltiplo ni porcentaje. No se filtra por color de las velas de referencia: pueden ser alcistas o bajistas. La candidata debe tener un volumen igual o superior al mayor volumen de esas velas de mayor rango. La dirección de la operación sigue el color de la candidata, salvo la excepción de tendencia ya configurada. La entrada se simula en la apertura de la vela siguiente.</div>
  </section>
@@ -378,7 +380,7 @@ async function deleteSavedDataset(){const id=$('savedCsv').value;if(!id)return;c
 async function deleteAllSavedDatasets(){if(!confirm('¿Eliminar TODOS los CSV guardados en el historial de este navegador? Esta acción no se puede deshacer.'))return;try{const db=await openSessionDB();await new Promise((resolve,reject)=>{const tx=db.transaction([DATASET_STORE,DATASET_META_STORE],'readwrite');tx.objectStore(DATASET_STORE).clear();tx.objectStore(DATASET_META_STORE).clear();tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||Error('No se pudo vaciar el historial'))});db.close();activeDatasetId=null;await saveSession();await refreshSavedDatasets();$('status').textContent='Se eliminaron todos los archivos del historial local.'}catch(err){$('status').textContent='No se pudo vaciar el historial: '+err.message}}
 async function useSavedDataset(){const btn=$('loadSavedCsv');btn.disabled=true;btn.textContent='Abriendo…';try{const id=$('savedCsv').value;if(!id)throw Error('Selecciona un archivo del historial.');const db=await openSessionDB();let item;try{item=await new Promise((resolve,reject)=>{const tx=db.transaction(DATASET_STORE,'readonly'),req=tx.objectStore(DATASET_STORE).get(id);req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||Error('No se pudo leer el CSV'))})}finally{db.close()}if(!item||!Array.isArray(item.bars))throw Error('No se encontró el histórico guardado.');loadBars(item.bars,item.name,id);$('status').textContent='Histórico abierto correctamente: '+item.bars.length.toLocaleString()+' velas.'}catch(err){$('status').textContent='No se pudo cargar el archivo guardado: '+err.message}finally{btn.textContent='Abrir histórico';btn.disabled=!$('savedCsv').value}}
 function loadBars(data,name,datasetId=null){priceZoom=1;priceManual=null;liveSrc=null;$('replayToolbar')?.classList.remove('live-src');stopReplayPlayback();replayOn=false;manualPositions=[];replayPreviewIndex=null;document.body.classList.remove('replay-active');bars=data;activeDatasetId=datasetId;replayIndex=bars.length-1;manualFibs=[];selectedFib=null;fibDraft=null;selectedCandleIndex=null;updateReplayControls();visible=Math.min(200,bars.length);viewStart=Math.max(0,bars.length-visible);trades=[];synthetic=false;$('run').disabled=false;$('status').textContent='Histórico cargado: '+bars.length.toLocaleString()+' velas · '+name;$('chartname').textContent='XAUUSD · '+name;$('chartmeta').textContent='Histórico cargado: '+bars.length.toLocaleString()+' velas. El backtesting buscará hasta 700 operaciones válidas.';stats();renderTrades();draw();scheduleSave()}
-async function saveSession(){if(!persistenceReady)return;try{const db=await openSessionDB();const snapshot={id:'current',bars:activeDatasetId?null:bars,datasetId:activeDatasetId,trades,manualPositions,manualFibs,viewStart,visible,selected,synthetic,params:{divBars:$('divBars').value,atr:$('atr').value,rr:$('rr').value,atrn:$('atrn').value,cost:$('cost').value,beTrigger:$('beTrigger').value},chartname:$('chartname').textContent,chartmeta:$('chartmeta').textContent,status:$('status').textContent,savedAt:new Date().toISOString()};await new Promise((resolve,reject)=>{const tx=db.transaction(SESSION_STORE,'readwrite');tx.objectStore(SESSION_STORE).put(snapshot);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||Error('No se pudo guardar la sesión'));tx.onabort=()=>reject(tx.error||Error('Guardado cancelado'))});db.close();$('sessionStatus').textContent='Sesión guardada en este dispositivo · '+new Date().toLocaleTimeString()}catch(err){$('sessionStatus').textContent='No se pudo guardar la sesión local: '+err.message}}
+async function saveSession(){if(!persistenceReady)return;try{const db=await openSessionDB();const snapshot={id:'current',bars:activeDatasetId?null:bars,datasetId:activeDatasetId,trades,manualPositions,manualFibs,viewStart,visible,selected,synthetic,params:{divBars:$('divBars').value,atr:$('atr').value,rr:$('rr').value,atrn:$('atrn').value,cost:$('cost').value,beTrigger:$('beTrigger').value,strategy:$('strategy').value},chartname:$('chartname').textContent,chartmeta:$('chartmeta').textContent,status:$('status').textContent,savedAt:new Date().toISOString()};await new Promise((resolve,reject)=>{const tx=db.transaction(SESSION_STORE,'readwrite');tx.objectStore(SESSION_STORE).put(snapshot);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||Error('No se pudo guardar la sesión'));tx.onabort=()=>reject(tx.error||Error('Guardado cancelado'))});db.close();$('sessionStatus').textContent='Sesión guardada en este dispositivo · '+new Date().toLocaleTimeString()}catch(err){$('sessionStatus').textContent='No se pudo guardar la sesión local: '+err.message}}
 function scheduleSave(){if(!persistenceReady)return;clearTimeout(saveTimer);saveTimer=setTimeout(saveSession,500)}
 async function restoreSession(){
  let db=null;
@@ -422,6 +424,44 @@ function parseCSV(text){
 }
 function atrAt(i,n){let sum=0,c=0;for(let k=Math.max(1,i-n+1);k<=i;k++){let b=bars[k],p=bars[k-1],tr=Math.max(b.high-b.low,Math.abs(b.high-p.close),Math.abs(b.low-p.close));sum+=tr;c++}return c?sum/c:(bars[i].high-bars[i].low)}
 let backtestRunId=0;
+function impulseSignals(N,an,rr,cost,beR){
+ const out=[],vol=k=>Number(bars[k].volume)||0,mean=(a,b)=>{let t=0;for(let k=a;k<=b;k++)t+=vol(k);return t/Math.max(1,b-a+1)};
+ let i=Math.max(N,an);
+ while(i<bars.length-2){
+  const b=bars[i],dir=b.close>b.open?1:-1,v=vol(i);
+  let maxV=0;for(let k=i-N;k<i;k++)maxV=Math.max(maxV,vol(k));
+  if(b.close===b.open||!v||v<maxV||v<mean(i-N,i-1)*1.5){i++;continue}
+  // Precios "en la dirección de la operación": así compras y ventas usan la misma regla.
+  const hiOf=x=>dir===1?x.high:-x.low,loOf=x=>dir===1?x.low:-x.high;
+  let lo=Infinity,li=i,hi=hiOf(b),hk=i,found=null;
+  for(let k=i-N;k<=i;k++){const l=loOf(bars[k]);if(l<lo){lo=l;li=k}}
+  const atr=atrAt(i,an);
+  for(let k=i+1;k<bars.length-1&&k<=hk+40;k++){
+   const x=bars[k];
+   if(loOf(x)<lo)break;
+   if(hiOf(x)>hi){hi=hiOf(x);hk=k;continue}
+   const size=hi-lo;if(size<atr*3)continue;
+   const depth=(hi-dir*x.close)/size;
+   let touched=false;for(let m=hk+1;m<=k;m++)if(loOf(bars[m])<=hi-size*.5){touched=true;break}
+   if(touched&&dir*(x.close-x.open)>0&&depth>=.382&&depth<=.618&&vol(k)<v*.7&&mean(hk+1,k)<mean(li,hk)){found=k;break}
+  }
+  if(found===null){i++;continue}
+  const entryIndex=found+1,entry=bars[entryIndex].open+dir*cost/2,initialSL=dir*lo-dir*atr*.1,risk=(entry-initialSL)*dir;
+  if(risk<=0){i=found+1;continue}
+  const tp=entry+dir*risk*rr,bePrice=entry+dir*risk*beR;
+  let sl=initialSL,beTriggered=false,exit=entryIndex,price=bars[entryIndex].close,reason='Fin de datos';
+  for(let k=entryIndex;k<bars.length;k++){
+   const x=bars[k],hitSL=dir===1?x.low<=sl:x.high>=sl,hitTP=dir===1?x.high>=tp:x.low<=tp;exit=k;
+   if(hitSL){price=sl;reason=beTriggered?'Break Even':'Stop Loss';break}
+   if(hitTP){price=tp;reason='Take Profit';break}
+   if(!beTriggered&&(dir===1?x.high>=bePrice:x.low<=bePrice)){beTriggered=true;sl=entry}
+   price=x.close;
+  }
+  out.push({dir,signal:found,entryIndex,exitIndex:exit,entry,sl,initialSL,tp,exit:price,pnl:(price-entry)*dir-cost,reason,time:bars[entryIndex].time,exitTime:bars[exit].time,setup:'IMPULSO FIB',beTriggered,beR,fib:{id:-1,i1:li,p1:dir*lo,i2:hk,p2:dir*hi,ext:false}});
+  i=exit+1;
+ }
+ return out;
+}
 function backtest(){
  if(!Array.isArray(bars)||bars.length<30){$('status').textContent='Carga primero un CSV válido con al menos 30 velas.';return}
  stopReplayPlayback();replayOn=false;document.body.classList.remove('replay-active');
@@ -509,6 +549,12 @@ function backtest(){
    console.error('XAUUSD Volume Lab backtesting error',err);
   }
  }
+ if($('strategy').value==='impulse'){
+  setTimeout(()=>{if(runId!==backtestRunId)return;try{candidates=impulseSignals(win,an,rr,cost,beR);finish(true);
+   if(trades.length){$('status').textContent='Impulso + Fibonacci: '+candidates.length+' operaciones en '+bars.length.toLocaleString()+' velas'+(candidates.length>maxTrades?' (se muestran '+maxTrades+')':'')+'. Toca una operación para ver su Fibonacci.';focusTrade(trades.length-1)}
+   else{$('status').textContent='Impulso + Fibonacci: ninguna operación cumplió las reglas.';$('chartmeta').textContent=$('status').textContent}
+   scheduleSave()}catch(err){$('run').disabled=false;$('run').textContent='Ejecutar backtesting';$('status').textContent='Error: '+err.message}},30);
+  return}
  processChunk();
 }
 function stats(){let n=trades.length,w=trades.filter(t=>t.pnl>0).length,g=trades.filter(t=>t.pnl>0).reduce((a,t)=>a+t.pnl,0),l=-trades.filter(t=>t.pnl<0).reduce((a,t)=>a+t.pnl,0),net=g-l,eq=0,peak=0,dd=0;trades.forEach(t=>{eq+=t.pnl;peak=Math.max(peak,eq);dd=Math.max(dd,peak-eq)});$('ntrades').textContent=n;$('winrate').textContent=n?(w/n*100).toFixed(1)+'%':'—';$('net').textContent=n?net.toFixed(2):'—';$('net').className=net>=0?'pos':'neg';$('pf').textContent=l?(g/l).toFixed(2):(g?'∞':'—');$('dd').textContent=n?dd.toFixed(2):'—'}
@@ -582,7 +628,7 @@ function fibPriceAt(f,L){return f.p2+(f.p1-f.p2)*L/100}
 function fibUi(){const b=$('fibToolBtn');if(b)b.classList.toggle('active',fibToolMode);const r=$('fibRayBtn');if(r){r.disabled=selectedFib===null;const f=manualFibs.find(q=>q.id===selectedFib);r.classList.toggle('active',!!(f&&f.ext))}}
 function drawManualFibs(g){
  fibGeom=[];const c=ctx,s=scaleInfo;if(!s)return;
- const list=manualFibs.slice();if(fibDraft)list.push(fibDraft);if(!list.length)return;
+ const list=manualFibs.slice();if(trades[selected]?.fib)list.push(trades[selected].fib);if(fibDraft)list.push(fibDraft);if(!list.length)return;
  c.save();c.beginPath();c.rect(g.left,g.top,g.W-g.left-g.right,s.priceH);c.clip();
  list.forEach(f=>{
   const draft=f===fibDraft,x1=g.x(f.i1),y1=g.y(f.p1),x2=g.x(f.i2),y2=g.y(f.p2),xl=Math.min(x1,x2),xr=f.ext?g.W-g.right:Math.max(x1,x2),col='#aeb9c8',sel=!draft&&f.id===selectedFib,ys=[];

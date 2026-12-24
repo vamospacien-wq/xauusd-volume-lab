@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-24T17:15:07+00:00",
-  "generated_at_bogota": "2026-12-24T12:15:07-05:00",
+  "generated_at_utc": "2026-12-24T19:34:46+00:00",
+  "generated_at_bogota": "2026-12-24T14:34:46-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3610.52,
-  "change_24h_pct": 0.55,
+  "price": 3613.31,
+  "change_24h_pct": 0.64,
   "bias": "bajista",
   "score": -4,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3610.52,
-    "sl": 3633.43,
-    "tp1": 3576.16,
-    "tp2": 3553.25,
+    "entry": 3613.31,
+    "sl": 3636.22,
+    "tp1": 3578.95,
+    "tp2": 3556.04,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -495,9 +495,9 @@
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3628.05,
-      "low": 3605.61,
-      "change_pct": -0.14,
-      "range": 22.44
+      "low": 3604.41,
+      "change_pct": -0.06,
+      "range": 23.64
     }
   ],
   "events_ok": true,
@@ -506,7 +506,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -4 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3610.52 frente a EMA20 3661.46, EMA50 3752.44 y EMA200 4100.3 en diario.",
+    "Precio 3613.31 frente a EMA20 3661.46, EMA50 3752.44 y EMA200 4100.3 en diario.",
     "RSI(14): 41 en diario y 51 en 4h. ATR diario ≈ 70.57 USD.",
     "Volumen de ayer: 0.31× el promedio de 20 días.",
     "Pivote 3586.0; resistencias 3618.87 / 3641.24; soportes 3563.63 / 3530.76."

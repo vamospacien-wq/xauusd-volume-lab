@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-28T20:26:50+00:00",
-  "generated_at_bogota": "2026-12-28T15:26:50-05:00",
+  "generated_at_utc": "2026-12-28T22:53:12+00:00",
+  "generated_at_bogota": "2026-12-28T17:53:12-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3574.03,
-  "change_24h_pct": -1.34,
+  "price": 3576.3,
+  "change_24h_pct": -1.24,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3574.03,
-    "sl": 3588.59,
-    "tp1": 3552.19,
-    "tp2": 3537.63,
+    "entry": 3576.3,
+    "sl": 3590.86,
+    "tp1": 3554.46,
+    "tp2": 3539.9,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -470,7 +470,7 @@
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila S2 en 3574.22 arriba y mín. 20 d en 3553.12 abajo."
+    "Vigila S1 en 3586.46 arriba y S2 en 3574.22 abajo."
   ],
   "sessions": [
     {
@@ -487,12 +487,12 @@
     },
     {
       "name": "Nueva York",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "8:00 a. m.",
       "closes": "5:00 p. m.",
       "high": 3581.67,
       "low": 3565.0,
-      "change_pct": -0.11,
+      "change_pct": -0.08,
       "range": 16.67
     }
   ],
@@ -519,7 +519,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3574.03 frente a EMA20 3644.54, EMA50 3731.45 y EMA200 4075.67 en diario.",
+    "Precio 3576.3 frente a EMA20 3644.54, EMA50 3731.45 y EMA200 4075.67 en diario.",
     "RSI(14): 41 en diario y 34 en 4h. ATR diario ≈ 58.79 USD.",
     "Volumen de ayer: 0.24× el promedio de 20 días.",
     "Pivote 3609.89; resistencias 3622.13 / 3645.56; soportes 3586.46 / 3574.22."

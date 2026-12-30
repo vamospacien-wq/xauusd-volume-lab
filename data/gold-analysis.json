@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-30T03:11:33+00:00",
-  "generated_at_bogota": "2026-12-29T22:11:33-05:00",
+  "generated_at_utc": "2026-12-30T09:42:13+00:00",
+  "generated_at_bogota": "2026-12-30T04:42:13-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3535.27,
-  "change_24h_pct": -1.52,
+  "price": 3535.51,
+  "change_24h_pct": -1.56,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -16,9 +16,9 @@
     "ema50": 3717.82,
     "ema200": 4063.12,
     "rsi_daily": 34.1,
-    "rsi_4h": 26.0,
+    "rsi_4h": 37.7,
     "atr_daily": 60.16,
-    "atr_4h": 18.34,
+    "atr_4h": 19.17,
     "volume_ratio": 1.35
   },
   "levels": {
@@ -35,30 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3535.27,
-    "sl": 3553.61,
-    "tp1": 3507.76,
-    "tp2": 3489.43,
+    "entry": 3535.51,
+    "sl": 3554.68,
+    "tp1": 3506.76,
+    "tp2": 3487.59,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1797724800000,
-        3636.89,
-        3637.72,
-        3628.27,
-        3631.8
-      ],
-      [
-        1797739200000,
-        3631.8,
-        3632.15,
-        3630.69,
-        3631.49
-      ],
       [
         1797753600000,
         3631.5,
@@ -464,32 +450,51 @@
         3532.61,
         3524.0,
         3525.38
+      ],
+      [
+        1798588800000,
+        3525.37,
+        3539.88,
+        3515.63,
+        3534.49
+      ],
+      [
+        1798603200000,
+        3534.48,
+        3555.8,
+        3531.31,
+        3547.49
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
-    "Asia: rango 3515.63–3539.88 (24.25 USD, +0.28%). El precio está dentro de ese rango.",
+    "Asia: rango 3515.63–3555.8 (40.17 USD, +0.37%). El precio está dentro de ese rango.",
+    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
     "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
-    "Sin eventos de USD de impacto alto hoy.",
+    "Noticia de impacto alto: FOMC Meeting Minutes (2:00 p. m., hora de Bogotá). Evita abrir 15 min antes y espera 15 min después.",
     "Vigila Pivote en 3550.95 arriba y mín. de ayer en 3523.14 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "7:00 p. m.",
       "closes": "4:00 a. m.",
-      "high": 3539.88,
+      "high": 3555.8,
       "low": 3515.63,
-      "change_pct": 0.28,
-      "range": 24.25
+      "change_pct": 0.37,
+      "range": 40.17
     },
     {
       "name": "Londres",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "3:00 a. m.",
-      "closes": "12:00 p. m."
+      "closes": "12:00 p. m.",
+      "high": 3552.4,
+      "low": 3535.03,
+      "change_pct": -0.34,
+      "range": 17.37
     },
     {
       "name": "Nueva York",
@@ -499,22 +504,21 @@
     }
   ],
   "events_ok": true,
-  "events_today": [],
-  "events_upcoming": [
+  "events_today": [
     {
       "time": "2:00 p. m.",
       "title": "FOMC Meeting Minutes",
       "impact": "High",
       "forecast": "",
-      "previous": "",
-      "day": "30/12"
+      "previous": ""
     }
   ],
+  "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3535.27 frente a EMA20 3627.98, EMA50 3717.82 y EMA200 4063.12 en diario.",
-    "RSI(14): 34 en diario y 26 en 4h. ATR diario ≈ 60.16 USD.",
+    "Precio 3535.51 frente a EMA20 3627.98, EMA50 3717.82 y EMA200 4063.12 en diario.",
+    "RSI(14): 34 en diario y 38 en 4h. ATR diario ≈ 60.16 USD.",
     "Volumen de ayer: 1.35× el promedio de 20 días.",
     "Pivote 3550.95; resistencias 3578.77 / 3632.15; soportes 3497.57 / 3469.75."
   ],

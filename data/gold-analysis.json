@@ -1,12 +1,12 @@
 {
   "ready": true,
-  "generated_at_utc": "2026-12-31T09:43:26+00:00",
-  "generated_at_bogota": "2026-12-31T04:43:26-05:00",
+  "generated_at_utc": "2026-12-31T17:35:44+00:00",
+  "generated_at_bogota": "2026-12-31T12:35:44-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3552.85,
-  "change_24h_pct": 0.52,
+  "price": 3555.06,
+  "change_24h_pct": 1.44,
   "bias": "bajista",
-  "score": -6,
+  "score": -4,
   "trend": {
     "daily": "bajista",
     "h4": "bajista"
@@ -16,9 +16,9 @@
     "ema50": 3709.74,
     "ema200": 4056.42,
     "rsi_daily": 32.9,
-    "rsi_4h": 46.0,
+    "rsi_4h": 48.0,
     "atr_daily": 59.66,
-    "atr_4h": 23.74,
+    "atr_4h": 25.04,
     "volume_ratio": 1.57
   },
   "levels": {
@@ -35,30 +35,16 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3552.85,
-    "sl": 3576.59,
-    "tp1": 3517.24,
-    "tp2": 3493.5,
+    "entry": 3555.06,
+    "sl": 3580.1,
+    "tp1": 3517.5,
+    "tp2": 3492.46,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1797840000000,
-        3629.35,
-        3630.32,
-        3617.42,
-        3620.75
-      ],
-      [
-        1797854400000,
-        3620.82,
-        3625.21,
-        3595.52,
-        3610.67
-      ],
       [
         1797868800000,
         3610.4,
@@ -464,43 +450,54 @@
         3563.9,
         3540.93,
         3548.39
+      ],
+      [
+        1798704000000,
+        3548.69,
+        3557.5,
+        3532.82,
+        3541.44
+      ],
+      [
+        1798718400000,
+        3541.43,
+        3575.89,
+        3534.82,
+        3553.01
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
-    "Asia: rango 3501.5–3563.9 (62.4 USD, +0.89%). El precio está dentro de ese rango.",
-    "Londres sigue dentro del rango asiático: aún no hay dirección definida.",
-    "Nueva York abre a las 8:00 a. m. (Bogotá): suele traer el movimiento más fuerte del día.",
     "Sin eventos de USD de impacto alto hoy.",
     "Vigila máx. de ayer en 3555.8 arriba y R1 en 3544.24 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "cerrada",
+      "status": "pendiente",
       "opens": "7:00 p. m.",
-      "closes": "4:00 a. m.",
-      "high": 3563.9,
-      "low": 3501.5,
-      "change_pct": 0.89,
-      "range": 62.4
+      "closes": "4:00 a. m."
     },
     {
       "name": "Londres",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "3:00 a. m.",
       "closes": "12:00 p. m.",
-      "high": 3557.5,
-      "low": 3540.47,
-      "change_pct": 0.12,
-      "range": 17.03
+      "high": 3575.89,
+      "low": 3532.82,
+      "change_pct": 0.27,
+      "range": 43.07
     },
     {
       "name": "Nueva York",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "8:00 a. m.",
-      "closes": "5:00 p. m."
+      "closes": "5:00 p. m.",
+      "high": 3575.89,
+      "low": 3534.82,
+      "change_pct": 0.49,
+      "range": 41.07
     }
   ],
   "events_ok": true,
@@ -508,9 +505,9 @@
   "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3552.85 frente a EMA20 3616.92, EMA50 3709.74 y EMA200 4056.42 en diario.",
-    "RSI(14): 33 en diario y 46 en 4h. ATR diario ≈ 59.66 USD.",
+    "Sesgo bajista (puntuación -4 de ±6). Diario: tendencia bajista; 4h: bajista.",
+    "Precio 3555.06 frente a EMA20 3616.92, EMA50 3709.74 y EMA200 4056.42 en diario.",
+    "RSI(14): 33 en diario y 48 en 4h. ATR diario ≈ 59.66 USD.",
     "Volumen de ayer: 1.57× el promedio de 20 días.",
     "Pivote 3523.44; resistencias 3544.24 / 3576.61; soportes 3491.07 / 3470.27."
   ],

@@ -1,57 +1,50 @@
 {
   "ready": true,
-  "generated_at_utc": "2027-01-01T22:24:27+00:00",
-  "generated_at_bogota": "2027-01-01T17:24:27-05:00",
+  "generated_at_utc": "2027-01-02T00:24:18+00:00",
+  "generated_at_bogota": "2027-01-01T19:24:18-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3551.49,
-  "change_24h_pct": -0.22,
+  "price": 3546.03,
+  "change_24h_pct": -0.35,
   "bias": "bajista",
-  "score": -4,
+  "score": -6,
   "trend": {
     "daily": "bajista",
     "h4": "bajista"
   },
   "indicators": {
-    "ema20": 3611.53,
-    "ema50": 3703.88,
-    "ema200": 4050.4,
-    "rsi_daily": 40.8,
-    "rsi_4h": 48.6,
-    "atr_daily": 60.72,
-    "atr_4h": 17.33,
-    "volume_ratio": 1.66
+    "ema20": 3605.8,
+    "ema50": 3697.9,
+    "ema200": 4044.55,
+    "rsi_daily": 39.8,
+    "rsi_4h": 46.8,
+    "atr_daily": 57.35,
+    "atr_4h": 16.71,
+    "volume_ratio": 0.31
   },
   "levels": {
-    "pivot": 3545.9,
-    "r1": 3590.29,
-    "r2": 3620.29,
-    "s1": 3515.9,
-    "s2": 3471.51,
+    "pivot": 3552.99,
+    "r1": 3558.99,
+    "r2": 3566.57,
+    "s1": 3545.41,
+    "s2": 3539.41,
     "high20": 3725.76,
     "low20": 3501.5,
-    "prev_high": 3575.89,
-    "prev_low": 3501.5,
-    "prev_close": 3560.3
+    "prev_high": 3560.58,
+    "prev_low": 3547.0,
+    "prev_close": 3551.4
   },
   "signal": {
     "side": "venta",
-    "entry": 3551.49,
-    "sl": 3568.82,
-    "tp1": 3525.49,
-    "tp2": 3508.16,
+    "entry": 3546.03,
+    "sl": 3562.74,
+    "tp1": 3520.97,
+    "tp2": 3504.26,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
   "chart": {
     "interval": "4h",
     "candles": [
-      [
-        1797969600000,
-        3577.55,
-        3593.97,
-        3571.36,
-        3592.73
-      ],
       [
         1797984000000,
         3592.71,
@@ -464,20 +457,32 @@
         3556.86,
         3553.44,
         3555.31
+      ],
+      [
+        1798833600000,
+        3555.3,
+        3555.63,
+        3547.0,
+        3551.4
       ]
     ]
   },
   "plan": [
     "Sesgo bajista: prioriza ventas en rebotes hacia el pivote o la EMA20; evita perseguir el precio.",
+    "Asia: rango 3544.18–3551.57 (7.39 USD, -0.15%). El precio está dentro de ese rango.",
     "Sin eventos de USD de impacto alto hoy.",
-    "Vigila máx. de ayer en 3575.89 arriba y Pivote en 3545.9 abajo."
+    "Vigila mín. de ayer en 3547.0 arriba y S1 en 3545.41 abajo."
   ],
   "sessions": [
     {
       "name": "Asia (Tokio)",
-      "status": "pendiente",
+      "status": "en curso",
       "opens": "7:00 p. m.",
-      "closes": "4:00 a. m."
+      "closes": "4:00 a. m.",
+      "high": 3551.57,
+      "low": 3544.18,
+      "change_pct": -0.15,
+      "range": 7.39
     },
     {
       "name": "Londres",
@@ -501,20 +506,20 @@
   "events_upcoming": [],
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
-    "Sesgo bajista (puntuación -4 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3551.49 frente a EMA20 3611.53, EMA50 3703.88 y EMA200 4050.4 en diario.",
-    "RSI(14): 41 en diario y 49 en 4h. ATR diario ≈ 60.72 USD.",
-    "Volumen de ayer: 1.66× el promedio de 20 días.",
-    "Pivote 3545.9; resistencias 3590.29 / 3620.29; soportes 3515.9 / 3471.51."
+    "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
+    "Precio 3546.03 frente a EMA20 3605.8, EMA50 3697.9 y EMA200 4044.55 en diario.",
+    "RSI(14): 40 en diario y 47 en 4h. ATR diario ≈ 57.35 USD.",
+    "Volumen de ayer: 0.31× el promedio de 20 días.",
+    "Pivote 3552.99; resistencias 3558.99 / 3566.57; soportes 3545.41 / 3539.41."
   ],
   "scenarios": [
     {
       "name": "Escenario alcista",
-      "text": "Cierre de 4h sobre 3590.29 abre camino a 3620.29. Se invalida con cierre bajo 3545.9."
+      "text": "Cierre de 4h sobre 3558.99 abre camino a 3566.57. Se invalida con cierre bajo 3552.99."
     },
     {
       "name": "Escenario bajista",
-      "text": "Cierre de 4h bajo 3515.9 abre camino a 3471.51. Se invalida con cierre sobre 3545.9."
+      "text": "Cierre de 4h bajo 3545.41 abre camino a 3539.41. Se invalida con cierre sobre 3552.99."
     }
   ],
   "notes": [

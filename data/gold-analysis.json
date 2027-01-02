@@ -1,10 +1,10 @@
 {
   "ready": true,
-  "generated_at_utc": "2027-01-02T16:41:46+00:00",
-  "generated_at_bogota": "2027-01-02T11:41:46-05:00",
+  "generated_at_utc": "2027-01-02T18:39:47+00:00",
+  "generated_at_bogota": "2027-01-02T13:39:47-05:00",
   "source": "Binance PAXGUSDT (proxy del oro; puede diferir del spot XAUUSD)",
-  "price": 3529.02,
-  "change_24h_pct": -0.75,
+  "price": 3533.26,
+  "change_24h_pct": -0.64,
   "bias": "bajista",
   "score": -6,
   "trend": {
@@ -35,10 +35,10 @@
   },
   "signal": {
     "side": "venta",
-    "entry": 3529.02,
-    "sl": 3545.18,
-    "tp1": 3504.77,
-    "tp2": 3488.61,
+    "entry": 3533.26,
+    "sl": 3549.42,
+    "tp1": 3509.01,
+    "tp2": 3492.85,
     "rr1": 1.5,
     "basis": "Riesgo = 1 ATR(14) en 4h"
   },
@@ -481,12 +481,12 @@
     },
     {
       "name": "Londres",
-      "status": "en curso",
+      "status": "cerrada",
       "opens": "3:00 a. m.",
       "closes": "12:00 p. m.",
       "high": 3544.08,
       "low": 3526.84,
-      "change_pct": -0.2,
+      "change_pct": -0.21,
       "range": 17.24
     },
     {
@@ -496,7 +496,7 @@
       "closes": "5:00 p. m.",
       "high": 3542.1,
       "low": 3526.84,
-      "change_pct": -0.27,
+      "change_pct": -0.15,
       "range": 15.26
     }
   ],
@@ -514,7 +514,7 @@
   "events_source": "Forex Factory (feed gratuito de Fair Economy) · USD, impacto medio y alto · hora de Bogotá",
   "summary": [
     "Sesgo bajista (puntuación -6 de ±6). Diario: tendencia bajista; 4h: bajista.",
-    "Precio 3529.02 frente a EMA20 3605.8, EMA50 3697.9 y EMA200 4044.55 en diario.",
+    "Precio 3533.26 frente a EMA20 3605.8, EMA50 3697.9 y EMA200 4044.55 en diario.",
     "RSI(14): 40 en diario y 41 en 4h. ATR diario ≈ 57.35 USD.",
     "Volumen de ayer: 0.31× el promedio de 20 días.",
     "Pivote 3552.99; resistencias 3558.99 / 3566.57; soportes 3545.41 / 3539.41."
